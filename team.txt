@@ -1,10 +1,10 @@
 Equipo de Desarrollo
 
 Integrantes:
-1. karol
+1. karol pedraza
 2. Pendiente
 3. Pendiente
 
 Proyecto:
 Aplicación de perfiles del equipo
-----------
+
